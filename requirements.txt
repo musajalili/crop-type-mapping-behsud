@@ -1,0 +1,12 @@
+# Versions used for the paper's results (Python 3.10, CUDA GPU; CPU also works but the TCN is slow)
+numpy==2.2.6
+pandas==2.3.3
+scipy==1.15.3
+scikit-learn==1.7.2
+imbalanced-learn==0.14.2
+torch==2.12.0
+rasterio==1.4.4
+matplotlib==3.10.9
+jupyter
+# Notebook 01 only (Earth Engine export)
+earthengine-api
